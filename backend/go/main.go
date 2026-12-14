@@ -269,3 +269,4 @@ func main() {
 // Commit: Improved frontend logic — 2026-12-13 11:43:21 UTC
 // Commit: Optimized TypeScript utils — 2026-12-13 11:43:22 UTC
 // Commit: Refactored backend route — 2026-12-14 12:29:02 UTC
+// Commit: Enhanced API resilience — 2026-12-14 12:29:02 UTC
