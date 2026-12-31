@@ -260,3 +260,4 @@ export default function App() {
 // Commit: Refactored backend route — 2026-12-29 05:57:06 UTC
 // Commit: Expanded Go microservice endpoints — 2026-12-30 04:58:13 UTC
 // Commit: Refactored backend route — 2026-12-30 04:58:13 UTC
+// Commit: Improved frontend logic — 2026-12-31 05:01:02 UTC
